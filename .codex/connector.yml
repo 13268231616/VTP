@@ -1,0 +1,26 @@
+# Codex GitHub Connector Configuration
+version: 1.0
+repository:
+  owner: 13268231616
+  name: VTP
+  url: https://github.com/13268231616/VTP
+  
+connector:
+  type: github
+  enabled: true
+  features:
+    - pull_requests
+    - issues
+    - discussions
+    - checks
+    - workflows
+    
+integrations:
+  vpt_token:
+    source: https://github.com/13268231616/TOKEN
+    sync: true
+    
+automation:
+  enabled: true
+  on_push: true
+  on_pull_request: true

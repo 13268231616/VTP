@@ -1,0 +1,13 @@
+{
+  "codex": {
+    "version": "1.0",
+    "enabled": true,
+    "repository": "13268231616/VTP",
+    "connector": {
+      "github": {
+        "authorized": true,
+        "scope": ["repo", "workflow", "read:org"]
+      }
+    }
+  }
+}
